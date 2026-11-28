@@ -340,10 +340,10 @@
         <a class="cta-link" href="#projects">All projects ↓</a>
       </div>
       <div class="counts-grid reveal">
-        <div class="count-cell"><div class="count-num c-violet">3</div><div class="count-label">Machine learning &amp; classification projects</div></div>
+        <div class="count-cell"><div class="count-num c-violet">4</div><div class="count-label">Machine learning &amp; classification projects</div></div>
         <div class="count-cell"><div class="count-num c-blue">2</div><div class="count-label">Production data pipelines — Dun &amp; Bradstreet and McGill research</div></div>
         <div class="count-cell"><div class="count-num c-teal">1</div><div class="count-label">SQL + Tableau visualization pipeline</div></div>
-        <div class="count-cell"><div class="count-num c-gold">7</div><div class="count-label">Tools in active use — Python, SQL, Databricks, Tableau, Power BI, Cognos, Excel</div></div>
+        <div class="count-cell"><div class="count-num c-gold">8</div><div class="count-label">Tools in active use — Python, SQL, Databricks, PyTorch, Tableau, Power BI, Cognos, Excel</div></div>
       </div>
     </div>
   </section>
@@ -356,11 +356,24 @@
           <div class="section-eyebrow">Selected work</div>
           <h2 class="section-title">Projects</h2>
         </div>
-        <span class="section-num">01 — 05</span>
+        <span class="section-num">01 — 06</span>
       </div>
     </div>
 
     <div class="wrap" style="padding:0;">
+      <div class="project reveal">
+        <div class="proj-media b-blue" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><polygon points="38,8 62,8 92,92 8,92" fill="none" stroke="#3a4048" stroke-width="1.5"/><line x1="50" y1="12" x2="50" y2="22" stroke="#e3a857" stroke-width="2.5"/><line x1="50" y1="32" x2="50" y2="44" stroke="#e3a857" stroke-width="2.5"/><line x1="50" y1="56" x2="50" y2="70" stroke="#e3a857" stroke-width="2.5"/><line x1="50" y1="80" x2="50" y2="90" stroke="#e3a857" stroke-width="2.5"/><circle cx="64" cy="62" r="4" fill="#5fa8d3"/><line x1="52" y1="62" x2="60" y2="62" stroke="#5fa8d3" stroke-width="1.5" stroke-dasharray="2 2"/></svg>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tag c-blue">Deep Learning — MGSC 673, McGill</div>
+          <div class="proj-title">Runway Centerline Alignment from Wing-Camera Images</div>
+          <div class="proj-desc">Estimated how far a taxiing aircraft is from the runway centerline, and its heading error, from a single 8 × 16 grayscale wing-camera image (NASA ULI Aircraft Taxi Dataset). A 289K-parameter CNN built from scratch reached 0.18 m error in daylight and a fine-tuned ResNet-18 reached 0.13 m, but the CNN made fewer false "aligned" calls, the safety-critical mistake. Trained on daylight only, both models held up under overcast skies and failed at night: accuracy in one condition is not evidence for another.</div>
+          <div class="tool-pills"><span class="pill">PyTorch</span><span class="pill">CNN</span><span class="pill">Transfer Learning (ResNet-18)</span><span class="pill">Computer Vision</span><span class="pill">Distribution Shift</span></div>
+          <a class="proj-link" href="https://github.com/Bojunshen/runway-centerline" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+      </div>
+
       <div class="project reveal">
         <div class="proj-media b-gold" aria-hidden="true">
           <svg viewBox="0 0 100 100"><rect x="10" y="12" width="34" height="44" rx="2" fill="none" stroke="#3a4048" stroke-width="1.5"/><line x1="16" y1="22" x2="38" y2="22" stroke="#5c6570" stroke-width="2"/><line x1="16" y1="30" x2="38" y2="30" stroke="#5c6570" stroke-width="2"/><line x1="16" y1="38" x2="32" y2="38" stroke="#5c6570" stroke-width="2"/><polyline points="50,72 60,64 70,68 80,48 92,36" fill="none" stroke="#e3a857" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="48" r="3.5" fill="#5fa8d3"/><line x1="5" y1="88" x2="95" y2="88" stroke="#3a4048" stroke-width="1"/></svg>
@@ -555,7 +568,7 @@
         </div>
         <div>
           <div class="skill-group-title c-violet">Analytics &amp; ML</div>
-          <ul class="skill-list"><li>Databricks lakehouse &amp; ETL automation</li><li>DuckDB / Parquet pipelines</li><li>LightGBM, Random Forest, classification</li><li>Statistical testing (t-tests)</li><li>Big-data preprocessing</li></ul>
+          <ul class="skill-list"><li>Databricks lakehouse &amp; ETL automation</li><li>DuckDB / Parquet pipelines</li><li>CNNs &amp; transfer learning (PyTorch)</li><li>LightGBM, Random Forest, classification</li><li>Statistical testing (t-tests)</li><li>Big-data preprocessing</li></ul>
         </div>
         <div>
           <div class="skill-group-title c-teal">Visualization</div>
@@ -607,7 +620,7 @@
   }
 
   // Marquee content
-  const tools = ['Python','SQL','Databricks','Machine Learning','LightGBM','DuckDB','Tableau','Power BI','IBM Cognos','Statistical Testing','ETL Automation','Claude API','Data Engineering'];
+  const tools = ['Python','SQL','Databricks','Machine Learning','PyTorch','Computer Vision','LightGBM','DuckDB','Tableau','Power BI','IBM Cognos','Statistical Testing','ETL Automation','Claude API','Data Engineering'];
   const swatches = ['#e3a857','#5fa8d3','#9b87f5','#4fd1ae','#e8637a'];
   const track = document.getElementById('marquee-track');
   if(track){
